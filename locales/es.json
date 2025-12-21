@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "services": "Servicios",
+    "contact": "Contacto"
+  },
+  "home": {
+    "title": "Bienvenido a Mi Portafolio",
+    "subtitle": "Servicios profesionales de desarrollo web y diseño",
+    "cta": "Comenzar",
+    "featuredServices": "Servicios Destacados",
+    "servicesSubtitle": "Lo que ofrecemos para hacer tu proyecto exitoso",
+    "webDevelopment": "Desarrollo Web",
+    "webDevelopmentDesc": "Aplicaciones web modernas y responsivas utilizando las tecnologías más recientes. Construidas para rendimiento y escalabilidad.",
+    "uiuxDesign": "Diseño UI/UX",
+    "uiuxDesignDesc": "Interfaces de usuario hermosas e intuitivas diseñadas con accesibilidad y experiencia del usuario en primer plano.",
+    "deploymentSupport": "Implementación y Soporte",
+    "deploymentSupportDesc": "Implementación sin problemas, mantenimiento y soporte continuo para asegurar que tus aplicaciones funcionen sin interrupciones.",
+    "learnMore": "Aprender Más",
+    "readyToStart": "¿Listo para Iniciar Tu Proyecto?",
+    "readyToStartDesc": "Trabajemos juntos para llevar tu visión a la realidad.",
+    "contactUsToday": "Contáctanos Hoy"
+  },
+  "footer": {
+    "copyright": "© 2025 Mi Portafolio. Todos los derechos reservados."
+  }
+}

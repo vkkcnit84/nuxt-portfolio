@@ -1,0 +1,20 @@
+{
+  "name": "nuxt-portfolio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@mdi/js": "^7.4.47",
+    "@nuxtjs/i18n": "^10.2.1",
+    "nuxt": "^3.10.3",
+    "vue": "^3.5.25",
+    "vue-router": "^4.6.4",
+    "vuetify": "^3.3.23"
+  }
+}
