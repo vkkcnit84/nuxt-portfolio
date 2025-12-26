@@ -1,0 +1,12 @@
+{
+  "about": {
+    "title": "Sobre mí",
+    "subtitle": "Desarrollador y diseñador apasionado",
+    "welcome": "Bienvenido a mi historia",
+    "description": "Soy un desarrollador y diseñador web apasionado con más de 5 años de experiencia creando aplicaciones web hermosas, funcionales y responsivas.",
+    "skills": "Mis habilidades",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "design": "Diseño"
+  }
+}

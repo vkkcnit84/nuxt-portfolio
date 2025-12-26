@@ -7,9 +7,20 @@
         <v-avatar size="100" class="mb-4" color="white">
           <v-icon size="60" color="primary">mdi-account-badge</v-icon>
         </v-avatar>
-        <h1 class="display-1 font-weight-bold mb-2">About Me</h1>
+        <!-- <h1 class="display-1 font-weight-bold mb-2">About Me</h1> -->
+        <h1 class="display-1 font-weight-bold mb-2">{{ t('about.title') }}</h1>
+
         <p class="text-h6 mb-0">Passionate Developer & Designer</p>
       </v-col>
+    </v-row>
+    <v-row>
+      <h1 class="display-1 font-weight-bold mb-2">
+        {{ t('about.title') }}
+      </h1>
+
+      <p class="text-h6 mb-0">
+        {{ t('about.subtitle') }}
+      </p>
     </v-row>
 
     <!-- Card & Timeline -->
@@ -51,4 +62,5 @@
 </template>
 
 <script setup lang="ts">
+const { t } = useI18n()
 </script>
