@@ -8,12 +8,14 @@ export default defineNuxtConfig({
   i18n: {
     locales: [
       { code: 'en', name: 'English', file: 'en.json' },
-      { code: 'es', name: 'Spanish', file: 'es.json' }
+      { code: 'es', name: 'Spanish', file: 'es.json' },
+      { code: 'ar', name: 'العربية', file: 'ar.json' },
+      { code: 'ur', name: 'اردو', file: 'ur.json' }
     ],
-    defaultLocale: 'en',
+    defaultLocale: 'es',
     strategy: 'prefix_except_default',
     lazy: true,
-    langDir: 'vinay/locales/' // <-- this is correct if folder is at project root
+    langDir: 'i18n/locales/' // <-- this is correct if folder is at project root
 },
   css: ['vuetify/styles'],
 
