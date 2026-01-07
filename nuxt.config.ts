@@ -1,43 +1,25 @@
-// https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
-  devtools: { enabled: true },
 
-  modules: [
-    // @nuxtjs/i18n setup for multi-language support (optional - uncomment to enable)
-    // '@nuxtjs/i18n',
-  ],
+  devtools: { enabled: false },
 
+  modules: ['@nuxtjs/i18n'],
+
+  i18n: {
+    locales: [
+      { code: 'en', name: 'English', file: 'en.json' },
+      { code: 'es', name: 'Spanish', file: 'es.json' },
+      { code: 'ar', name: 'العربية', file: 'ar.json' },
+      { code: 'ur', name: 'اردو', file: 'ur.json' }
+    ],
+    defaultLocale: 'es',
+    strategy: 'prefix_except_default',
+    lazy: true,
+    langDir: 'i18n/locales/' // <-- this is correct if folder is at project root
+},
   css: ['vuetify/styles'],
 
   build: {
-    transpile: ['vuetify'],
-  },
-
-  vite: {
-    define: {
-      'process.env.DEBUG': false,
-    },
-  },
-
-  // Uncomment and configure when ready to use i18n
-  // i18n: {
-  //   locales: [
-  //     {
-  //       code: 'en',
-  //       iso: 'en-US',
-  //       name: 'English',
-  //       file: 'en.json'
-  //     },
-  //     {
-  //       code: 'es',
-  //       iso: 'es-ES',
-  //       name: 'Español',
-  //       file: 'es.json'
-  //     }
-  //   ],
-  //   defaultLocale: 'en',
-  //   langDir: 'locales/',
-  //   strategy: 'prefix_except_default'
-  // }
+    transpile: ['vuetify']
+  }
 })

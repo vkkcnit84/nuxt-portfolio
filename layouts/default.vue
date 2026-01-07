@@ -12,10 +12,22 @@
       </v-avatar>
       <v-app-bar-title class="font-weight-bold text-h5">Vinay Kumar Singh</v-app-bar-title>
       <v-spacer />
-      <v-btn to="/" variant="text" class="text-white text-h6 mx-2">Home</v-btn>
-      <v-btn to="/about" variant="text" class="text-white text-h6 mx-2">About</v-btn>
-      <v-btn to="/services" variant="text" class="text-white text-h6 mx-2">Services</v-btn>
-      <v-btn to="/contact" variant="text" class="text-white text-h6 mx-2">Contact</v-btn>
+      <v-btn to="/" variant="text" class="text-white text-h6 mx-2">{{ $t('nav.home') }}</v-btn>
+      <v-btn to="/about" variant="text" class="text-white text-h6 mx-2">{{ $t('nav.about') }}</v-btn>
+      <v-btn to="/services" variant="text" class="text-white text-h6 mx-2">{{ $t('nav.services') }}</v-btn>
+      <v-btn to="/contact" variant="text" class="text-white text-h6 mx-2">{{ $t('nav.contact') }}</v-btn>
+
+      <!-- Language switcher -->
+      <v-select
+        v-model="selectedLocale"
+        :items="availableLocales"
+        item-title="label"
+        item-value="code"
+        variant="outlined"
+        density="compact"
+        class="ml-4"
+        style="max-width: 160px"
+      ></v-select>
     </v-app-bar>
 
     <!-- Main Content -->
@@ -37,6 +49,46 @@
 </template>
 
 <script setup lang="ts">
+import { ref, onMounted, watch } from 'vue'
+import { useI18n } from 'vue-i18n'
+
+const { locale } = useI18n()
+
+const availableLocales = [
+  { code: 'en', label: 'English', dir: 'ltr' },
+  { code: 'es', label: 'Español', dir: 'ltr' },
+  { code: 'ar', label: 'العربية', dir: 'rtl' },
+  { code: 'ur', label: 'اردو', dir: 'rtl' }
+]
+
+const selectedLocale = ref(locale.value || 'en')
+
+// when selectedLocale changes set i18n locale and persist
+watch(selectedLocale, (val) => {
+  if (!val) return
+  locale.value = val
+  try {
+    if (process.client) {
+      localStorage.setItem('nuxt_locale', val)
+      const dir = availableLocales.find(l => l.code === val)?.dir || 'ltr'
+      document.documentElement.setAttribute('dir', dir)
+    }
+  } catch (e) {
+    // ignore
+  }
+})
+
+onMounted(() => {
+  if (process.client) {
+    const saved = localStorage.getItem('nuxt_locale')
+    if (saved && saved !== selectedLocale.value) {
+      selectedLocale.value = saved
+      locale.value = saved
+    }
+    const dir = availableLocales.find(l => l.code === selectedLocale.value)?.dir || 'ltr'
+    document.documentElement.setAttribute('dir', dir)
+  }
+})
 </script>
 
 <style scoped>

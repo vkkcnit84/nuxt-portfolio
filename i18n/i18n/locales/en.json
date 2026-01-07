@@ -24,5 +24,18 @@
   },
   "footer": {
     "copyright": "© 2025 My Portfolio. All rights reserved."
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Passionate Developer & Designer",
+    "welcomeTitle": "Welcome to My Story",
+    "welcomeText": "I'm a passionate web developer and designer with over 5 years of experience in creating beautiful, functional, and responsive web applications. My journey in tech started with a curiosity about how websites work, and it has evolved into a fulfilling career.",
+    "skillsTitle": "My Skills",
+    "frontend": "Frontend",
+    "frontendSkills": "Vue.js • React • Angular • TypeScript",
+    "backend": "Backend",
+    "backendSkills": "Node.js • Python • PHP • Databases",
+    "design": "Design",
+    "designSkills": "Figma • Adobe XD • UI/UX • Prototyping"
   }
 }
